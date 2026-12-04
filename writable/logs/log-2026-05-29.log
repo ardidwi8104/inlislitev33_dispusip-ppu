@@ -1,0 +1,475 @@
+ERROR - 2026-05-29 07:06:26 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'inlislite_v33_db_kosong' in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'inlislite_v33_d...', 3306, '', 0)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#4 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#6 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#7 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#8 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#15 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'inlislite_v33_db_kosong' in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#5 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#6 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#7 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#8 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2026-05-29 07:06:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'inlislite_v33_db_kosong'
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `name`, `value`
+FROM `c_parameters`
+WHERE `name` = "branch"', [], false)
+ 3 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Common.php(429): CodeIgniter\Model->__call('get', [])
+ 5 APPPATH\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+ 6 APPPATH\Common.php(218): get_parameter('branch')
+ 7 APPPATH\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+ 8 SYSTEMPATH\Router\RouteCollection.php(372): include('C:\\laragon\\www\\inlislitev33\\app\\Modules\\Core\\Auth\\Config\\Routes.php')
+ 9 SYSTEMPATH\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+10 SYSTEMPATH\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+11 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-29 07:07:13 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'inlislite_v33_db_kosong' in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'inlislite_v33_d...', 3306, '', 0)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#4 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#6 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#7 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#8 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#15 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'inlislite_v33_db_kosong' in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#5 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#6 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#7 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#8 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2026-05-29 07:07:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'inlislite_v33_db_kosong'
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `name`, `value`
+FROM `c_parameters`
+WHERE `name` = "branch"', [], false)
+ 3 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Common.php(429): CodeIgniter\Model->__call('get', [])
+ 5 APPPATH\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+ 6 APPPATH\Common.php(218): get_parameter('branch')
+ 7 APPPATH\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+ 8 SYSTEMPATH\Router\RouteCollection.php(372): include('C:\\laragon\\www\\inlislitev33\\app\\Modules\\Core\\Auth\\Config\\Routes.php')
+ 9 SYSTEMPATH\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+10 SYSTEMPATH\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+11 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-29 07:08:17 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'inlislite_v33_db_kosong' in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'inlislite_v33_d...', 3306, '', 0)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#4 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#6 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#7 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#8 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#15 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'inlislite_v33_db_kosong' in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#5 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#6 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#7 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#8 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2026-05-29 07:08:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'inlislite_v33_db_kosong'
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `name`, `value`
+FROM `c_parameters`
+WHERE `name` = "branch"', [], false)
+ 3 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Common.php(429): CodeIgniter\Model->__call('get', [])
+ 5 APPPATH\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+ 6 APPPATH\Common.php(218): get_parameter('branch')
+ 7 APPPATH\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+ 8 SYSTEMPATH\Router\RouteCollection.php(372): include('C:\\laragon\\www\\inlislitev33\\app\\Modules\\Core\\Auth\\Config\\Routes.php')
+ 9 SYSTEMPATH\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+10 SYSTEMPATH\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+11 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-29 07:09:00 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'inlislite_v33_db_kosong' in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'inlislite_v33_d...', 3306, '', 0)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#4 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#6 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#7 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#8 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#15 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'inlislite_v33_db_kosong' in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#5 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#6 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#7 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#8 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2026-05-29 07:09:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'inlislite_v33_db_kosong'
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `name`, `value`
+FROM `c_parameters`
+WHERE `name` = "branch"', [], false)
+ 3 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Common.php(429): CodeIgniter\Model->__call('get', [])
+ 5 APPPATH\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+ 6 APPPATH\Common.php(218): get_parameter('branch')
+ 7 APPPATH\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+ 8 SYSTEMPATH\Router\RouteCollection.php(372): include('C:\\laragon\\www\\inlislitev33\\app\\Modules\\Core\\Auth\\Config\\Routes.php')
+ 9 SYSTEMPATH\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+10 SYSTEMPATH\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+11 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-29 07:09:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 07:09:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 07:09:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 07:09:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-29 08:46:34 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'inlislite_v33', 3306, '', 0)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#4 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#6 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#7 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#8 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#15 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#5 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#6 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#7 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#8 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2026-05-29 08:46:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `name`, `value`
+FROM `c_parameters`
+WHERE `name` = "branch"', [], false)
+ 3 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Common.php(429): CodeIgniter\Model->__call('get', [])
+ 5 APPPATH\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+ 6 APPPATH\Common.php(218): get_parameter('branch')
+ 7 APPPATH\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+ 8 SYSTEMPATH\Router\RouteCollection.php(372): include('C:\\laragon\\www\\inlislitev33\\app\\Modules\\Core\\Auth\\Config\\Routes.php')
+ 9 SYSTEMPATH\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+10 SYSTEMPATH\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+11 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-29 08:48:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 08:48:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 08:49:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 08:49:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-05-29 08:49:37 --> ErrorException: unlink(C:\laragon\www\inlislitev33\writable\debugbar/debugbar_1779961967.793117.json): No such file or directory
+[Method: GET, Route: /]
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 82.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'unlink(C:\\laragon\\www\\inlislitev33\\writable\\debugbar/debugbar_1779961967.793117.json): No such file or directory', 'C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Toolbar\\Collectors\\History.php', 82)
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(82): unlink('C:\\laragon\\www\\inlislitev33\\writable\\debugbar/debugbar_1779961967.793117.json')
+ 3 SYSTEMPATH\Debug\Toolbar.php(517): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles('1780019343.369055', 20)
+ 4 SYSTEMPATH\Debug\Toolbar.php(496): CodeIgniter\Debug\Toolbar->format([...], 'html')
+ 5 APPPATH\Config\Events.php(47): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(152): CodeIgniter\Events\Events::{closure:C:\laragon\www\inlislitev33\app\Config\Events.php:26}()
+ 7 SYSTEMPATH\CodeIgniter.php(325): CodeIgniter\Events\Events::trigger('pre_system')
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-29 08:50:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 08:50:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 08:51:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 08:51:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-29 08:51:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-29 08:51:19 --> MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT *
+FROM `catalogs`
+ORDER BY `CreateDate` DESC
+ LIMIT 8', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `catalogs`
+ORDER BY `CreateDate` DESC
+ LIMIT 8')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `catalogs`
+ORDER BY `CreateDate` DESC
+ LIMIT 8')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `catalogs`
+ORDER BY `CreateDate` DESC
+ LIMIT 8', [], false)
+ 5 APPPATH\Modules\Home\Controllers\Home.php(72): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Modules\Home\Controllers\Home.php(46): Home\Controllers\Home->getFeaturedBooks()
+ 7 SYSTEMPATH\CodeIgniter.php(951): Home\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Home\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-29 08:51:19 --> MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `collections`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `collections`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `collections`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `collections`', [], false)
+ 5 SYSTEMPATH\Model.php(523): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 6 APPPATH\Modules\Home\Controllers\Home.php(85): CodeIgniter\Model->countAllResults()
+ 7 APPPATH\Modules\Home\Controllers\Home.php(47): Home\Controllers\Home->getLibraryStatistics()
+ 8 SYSTEMPATH\CodeIgniter.php(951): Home\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Home\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-29 08:51:19 --> MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `t_berita`.*, `users`.`username`
+FROM `t_berita`
+LEFT JOIN `users` ON `users`.`id` = `t_berita`.`created_by`
+WHERE `t_berita`.`active` = 1
+ORDER BY `t_berita`.`created_at` DESC
+ LIMIT 4', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `t_berita`.*, `users`.`username`
+FROM `t_berita`
+LEFT JOIN `users` ON `users`.`id` = `t_berita`.`created_by`
+WHERE `t_berita`.`active` = 1
+ORDER BY `t_berita`.`created_at` DESC
+ LIMIT 4')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `t_berita`.*, `users`.`username`
+FROM `t_berita`
+LEFT JOIN `users` ON `users`.`id` = `t_berita`.`created_by`
+WHERE `t_berita`.`active` = 1
+ORDER BY `t_berita`.`created_at` DESC
+ LIMIT 4')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `t_berita`.*, `users`.`username`
+FROM `t_berita`
+LEFT JOIN `users` ON `users`.`id` = `t_berita`.`created_by`
+WHERE `t_berita`.`active` = :t_berita.active:
+ORDER BY `t_berita`.`created_at` DESC
+ LIMIT 4', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(4, 0)
+ 7 APPPATH\Modules\Home\Controllers\Home.php(170): CodeIgniter\BaseModel->findAll(4)
+ 8 APPPATH\Modules\Home\Controllers\Home.php(48): Home\Controllers\Home->getNews()
+ 9 SYSTEMPATH\CodeIgniter.php(951): Home\Controllers\Home->index()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Home\Controllers\Home))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-29 08:53:05 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'inlislite_v33', 3306, '', 0)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#4 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#6 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#7 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#8 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#15 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `n...', Array, false)
+#3 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\laragon\www\inlislitev33\app\Common.php(429): CodeIgniter\Model->__call('get', Array)
+#5 C:\laragon\www\inlislitev33\app\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+#6 C:\laragon\www\inlislitev33\app\Common.php(218): get_parameter('branch')
+#7 C:\laragon\www\inlislitev33\app\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+#8 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(372): include('C:\\laragon\\www\\...')
+#9 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+#10 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+#11 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#12 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#14 C:\laragon\www\inlislitev33\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\laragon\www\inlislitev33\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2026-05-29 08:53:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `name`, `value`
+FROM `c_parameters`
+WHERE `name` = "branch"', [], false)
+ 3 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Common.php(429): CodeIgniter\Model->__call('get', [])
+ 5 APPPATH\Common.php(213): get_single('c_parameters', 'id, name, value', 'name="branch"')
+ 6 APPPATH\Common.php(218): get_parameter('branch')
+ 7 APPPATH\Modules\Core\Auth\Config\Routes.php(5): is_profiling()
+ 8 SYSTEMPATH\Router\RouteCollection.php(372): include('C:\\laragon\\www\\inlislitev33\\app\\Modules\\Core\\Auth\\Config\\Routes.php')
+ 9 SYSTEMPATH\Router\RouteCollection.php(342): CodeIgniter\Router\RouteCollection->discoverRoutes()
+10 SYSTEMPATH\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+11 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-29 20:44:53 --> daftarkanInlisLite HTTP 409: {"error":"NPP '3171014A0000010' sudah terdaftar.","status":"duplicate"}
+

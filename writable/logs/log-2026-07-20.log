@@ -1,0 +1,345 @@
+DEBUG - 2026-07-20 14:02:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:03:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:03:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:04:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:04:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-20 14:17:38 --> [DEPRECATED] Opac\Controllers\Opac::applyFulltextSearch(): Implicitly marking parameter $rawSearch as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\Opac\Controllers\Opac.php on line 1612.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\Opac\\Controllers\\Opac.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Opac\\Controllers\\Opac')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Opac\\Controllers\\Opac')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Opac\\Controllers\\Opac')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('opac/statistics_anggota')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:17:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:31:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:31:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:32:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:35:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:35:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:45:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:45:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:45:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-20 14:45:35 --> [DEPRECATED] Endroid\QrCode\Builder\Builder::buildObject(): Implicitly marking parameter $optionsPrefix as nullable is deprecated, the explicit nullable type must be used instead in VENDORPATH\endroid\qr-code\src\Builder\Builder.php on line 249.
+ 1 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Builder\\Builder.php')
+ 3 APPPATH\Helpers\thumbnail_helper.php(85): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Builder\\Builder')
+ 4 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(134): get_qrcode_png('DISPUSIP/2026/1')
+ 5 SYSTEMPATH\CodeIgniter.php(974): Eksemplar\Controllers\EksemplarLabelController->print_label()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-07-20 14:45:35 --> [DEPRECATED] Endroid\QrCode\Writer\PngWriter::write(): Implicitly marking parameter $logo as nullable is deprecated, the explicit nullable type must be used instead in VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php on line 18.
+ 1 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\PngWriter.php')
+ 3 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(63): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\PngWriter')
+ 4 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(74): Endroid\QrCode\Builder\Builder->__construct()
+ 5 APPPATH\Helpers\thumbnail_helper.php(85): Endroid\QrCode\Builder\Builder::create()
+ 6 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(134): get_qrcode_png('DISPUSIP/2026/1')
+ 7 SYSTEMPATH\CodeIgniter.php(974): Eksemplar\Controllers\EksemplarLabelController->print_label()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-07-20 14:45:35 --> [DEPRECATED] Endroid\QrCode\Writer\PngWriter::write(): Implicitly marking parameter $label as nullable is deprecated, the explicit nullable type must be used instead in VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php on line 18.
+ 1 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\PngWriter.php')
+ 3 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(63): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\PngWriter')
+ 4 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(74): Endroid\QrCode\Builder\Builder->__construct()
+ 5 APPPATH\Helpers\thumbnail_helper.php(85): Endroid\QrCode\Builder\Builder::create()
+ 6 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(134): get_qrcode_png('DISPUSIP/2026/1')
+ 7 SYSTEMPATH\CodeIgniter.php(974): Eksemplar\Controllers\EksemplarLabelController->print_label()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-07-20 14:45:35 --> [DEPRECATED] Endroid\QrCode\Writer\AbstractGdWriter::write(): Implicitly marking parameter $logo as nullable is deprecated, the explicit nullable type must be used instead in VENDORPATH\endroid\qr-code\src\Writer\AbstractGdWriter.php on line 30.
+ 1 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\AbstractGdWriter.php')
+ 3 VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php(14): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\AbstractGdWriter')
+ 4 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\endroid\\qr-code\\src\\Writer\\PngWriter.php')
+ 5 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\PngWriter.php')
+ 6 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(63): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\PngWriter')
+ 7 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(74): Endroid\QrCode\Builder\Builder->__construct()
+ 8 APPPATH\Helpers\thumbnail_helper.php(85): Endroid\QrCode\Builder\Builder::create()
+ 9 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(134): get_qrcode_png('DISPUSIP/2026/1')
+10 SYSTEMPATH\CodeIgniter.php(974): Eksemplar\Controllers\EksemplarLabelController->print_label()
+11 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+12 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-07-20 14:45:35 --> [DEPRECATED] Endroid\QrCode\Writer\AbstractGdWriter::write(): Implicitly marking parameter $label as nullable is deprecated, the explicit nullable type must be used instead in VENDORPATH\endroid\qr-code\src\Writer\AbstractGdWriter.php on line 30.
+ 1 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\AbstractGdWriter.php')
+ 3 VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php(14): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\AbstractGdWriter')
+ 4 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\endroid\\qr-code\\src\\Writer\\PngWriter.php')
+ 5 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\PngWriter.php')
+ 6 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(63): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\PngWriter')
+ 7 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(74): Endroid\QrCode\Builder\Builder->__construct()
+ 8 APPPATH\Helpers\thumbnail_helper.php(85): Endroid\QrCode\Builder\Builder::create()
+ 9 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(134): get_qrcode_png('DISPUSIP/2026/1')
+10 SYSTEMPATH\CodeIgniter.php(974): Eksemplar\Controllers\EksemplarLabelController->print_label()
+11 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+12 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-07-20 14:45:35 --> [DEPRECATED] Endroid\QrCode\Writer\WriterInterface::write(): Implicitly marking parameter $logo as nullable is deprecated, the explicit nullable type must be used instead in VENDORPATH\endroid\qr-code\src\Writer\WriterInterface.php on line 15.
+ 1 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\WriterInterface.php')
+ 3 VENDORPATH\endroid\qr-code\src\Writer\AbstractGdWriter.php(21): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\WriterInterface')
+ 4 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\endroid\\qr-code\\src\\Writer\\AbstractGdWriter.php')
+ 5 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\AbstractGdWriter.php')
+ 6 VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php(14): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\AbstractGdWriter')
+ 7 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\endroid\\qr-code\\src\\Writer\\PngWriter.php')
+ 8 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\PngWriter.php')
+ 9 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(63): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\PngWriter')
+10 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(74): Endroid\QrCode\Builder\Builder->__construct()
+11 APPPATH\Helpers\thumbnail_helper.php(85): Endroid\QrCode\Builder\Builder::create()
+12 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(134): get_qrcode_png('DISPUSIP/2026/1')
+13 SYSTEMPATH\CodeIgniter.php(974): Eksemplar\Controllers\EksemplarLabelController->print_label()
+14 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+15 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+16 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+17 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+18 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-07-20 14:45:35 --> [DEPRECATED] Endroid\QrCode\Writer\WriterInterface::write(): Implicitly marking parameter $label as nullable is deprecated, the explicit nullable type must be used instead in VENDORPATH\endroid\qr-code\src\Writer\WriterInterface.php on line 15.
+ 1 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\WriterInterface.php')
+ 3 VENDORPATH\endroid\qr-code\src\Writer\AbstractGdWriter.php(21): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\WriterInterface')
+ 4 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\endroid\\qr-code\\src\\Writer\\AbstractGdWriter.php')
+ 5 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\AbstractGdWriter.php')
+ 6 VENDORPATH\endroid\qr-code\src\Writer\PngWriter.php(14): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\AbstractGdWriter')
+ 7 VENDORPATH\composer\ClassLoader.php(576): include('C:\\laragon\\www\\inlislitev33\\vendor\\endroid\\qr-code\\src\\Writer\\PngWriter.php')
+ 8 VENDORPATH\composer\ClassLoader.php(427): {closure:Composer\Autoload\ClassLoader::initializeIncludeClosure():575}('C:\\laragon\\www\\inlislitev33\\vendor\\composer/../endroid/qr-code/src\\Writer\\PngWriter.php')
+ 9 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(63): Composer\Autoload\ClassLoader->loadClass('Endroid\\QrCode\\Writer\\PngWriter')
+10 VENDORPATH\endroid\qr-code\src\Builder\Builder.php(74): Endroid\QrCode\Builder\Builder->__construct()
+11 APPPATH\Helpers\thumbnail_helper.php(85): Endroid\QrCode\Builder\Builder::create()
+12 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(134): get_qrcode_png('DISPUSIP/2026/1')
+13 SYSTEMPATH\CodeIgniter.php(974): Eksemplar\Controllers\EksemplarLabelController->print_label()
+14 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+15 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+16 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+17 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+18 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:46:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-20 14:46:13 --> Cart Class Initialized
+INFO - 2026-07-20 14:46:13 --> Cart Class Initialized
+WARNING - 2026-07-20 14:46:13 --> [DEPRECATED] member_register(): Optional parameter $activate_hash declared before required parameter $form_data is implicitly treated as a required parameter in APPPATH\Modules\SubModule\Member\Helpers\member_helper.php on line 51.
+ 1 SYSTEMPATH\Common.php(689): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 APPPATH\Modules\SubModule\Sirkulasi\Peminjaman\Controllers\Peminjaman.php(44): helper([...])
+ 3 SYSTEMPATH\CodeIgniter.php(944): Peminjaman\Controllers\Peminjaman->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-07-20 14:46:25 --> [DEPRECATED] Anggota\Controllers\AnggotaController::edit(): Implicitly marking parameter $ID as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Keanggotaan\Anggota\Controllers\AnggotaController.php on line 301.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Keanggotaan\\Anggota\\Controllers\\AnggotaController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Anggota\\Controllers\\AnggotaController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Anggota\\Controllers\\AnggotaController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Anggota\\Controllers\\AnggotaController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('anggota')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-07-20 14:46:25 --> [DEPRECATED] Anggota\Controllers\AnggotaController::detail(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Keanggotaan\Anggota\Controllers\AnggotaController.php on line 557.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Keanggotaan\\Anggota\\Controllers\\AnggotaController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Anggota\\Controllers\\AnggotaController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Anggota\\Controllers\\AnggotaController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Anggota\\Controllers\\AnggotaController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('anggota')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:46:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:46:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:46:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-20 14:46:35 --> Cart Class Initialized
+INFO - 2026-07-20 14:46:35 --> Cart Class Initialized
+WARNING - 2026-07-20 14:46:35 --> [DEPRECATED] member_register(): Optional parameter $activate_hash declared before required parameter $form_data is implicitly treated as a required parameter in APPPATH\Modules\SubModule\Member\Helpers\member_helper.php on line 51.
+ 1 SYSTEMPATH\Common.php(689): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 APPPATH\Modules\SubModule\Sirkulasi\Peminjaman\Controllers\Peminjaman.php(44): helper([...])
+ 3 SYSTEMPATH\CodeIgniter.php(944): Peminjaman\Controllers\Peminjaman->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:46:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:46:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-20 14:47:15 --> [DEPRECATED] Opac\Controllers\Opac::applyFulltextSearch(): Implicitly marking parameter $rawSearch as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\Opac\Controllers\Opac.php on line 1612.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\Opac\\Controllers\\Opac.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Opac\\Controllers\\Opac')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Opac\\Controllers\\Opac')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Opac\\Controllers\\Opac')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('opac')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:47:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-20 14:47:20 --> [DEPRECATED] Opac\Controllers\Opac::applyFulltextSearch(): Implicitly marking parameter $rawSearch as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\Opac\Controllers\Opac.php on line 1612.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\Opac\\Controllers\\Opac.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Opac\\Controllers\\Opac')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Opac\\Controllers\\Opac')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Opac\\Controllers\\Opac')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('opac/detail/20')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:47:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:47:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-20 14:47:34 --> Cart Class Initialized
+INFO - 2026-07-20 14:47:34 --> Cart Class Initialized
+WARNING - 2026-07-20 14:47:34 --> [DEPRECATED] member_register(): Optional parameter $activate_hash declared before required parameter $form_data is implicitly treated as a required parameter in APPPATH\Modules\SubModule\Member\Helpers\member_helper.php on line 51.
+ 1 SYSTEMPATH\Common.php(689): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 APPPATH\Modules\SubModule\Sirkulasi\Peminjaman\Controllers\Peminjaman.php(44): helper([...])
+ 3 SYSTEMPATH\CodeIgniter.php(944): Peminjaman\Controllers\Peminjaman->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:47:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-20 14:47:35 --> Cart Class Initialized
+INFO - 2026-07-20 14:47:35 --> Cart Class Initialized
+WARNING - 2026-07-20 14:47:35 --> [DEPRECATED] member_register(): Optional parameter $activate_hash declared before required parameter $form_data is implicitly treated as a required parameter in APPPATH\Modules\SubModule\Member\Helpers\member_helper.php on line 51.
+ 1 SYSTEMPATH\Common.php(689): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 APPPATH\Modules\SubModule\Sirkulasi\Peminjaman\Controllers\Peminjaman.php(44): helper([...])
+ 3 SYSTEMPATH\CodeIgniter.php(944): Peminjaman\Controllers\Peminjaman->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:47:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-20 14:47:41 --> Cart Class Initialized
+INFO - 2026-07-20 14:47:41 --> Cart Class Initialized
+WARNING - 2026-07-20 14:47:41 --> [DEPRECATED] member_register(): Optional parameter $activate_hash declared before required parameter $form_data is implicitly treated as a required parameter in APPPATH\Modules\SubModule\Member\Helpers\member_helper.php on line 51.
+ 1 SYSTEMPATH\Common.php(689): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 APPPATH\Modules\SubModule\Sirkulasi\Peminjaman\Controllers\Peminjaman.php(44): helper([...])
+ 3 SYSTEMPATH\CodeIgniter.php(944): Peminjaman\Controllers\Peminjaman->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:47:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-20 14:47:42 --> Cart Class Initialized
+INFO - 2026-07-20 14:47:42 --> Cart Class Initialized
+WARNING - 2026-07-20 14:47:42 --> [DEPRECATED] member_register(): Optional parameter $activate_hash declared before required parameter $form_data is implicitly treated as a required parameter in APPPATH\Modules\SubModule\Member\Helpers\member_helper.php on line 51.
+ 1 SYSTEMPATH\Common.php(689): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 APPPATH\Modules\SubModule\Sirkulasi\Peminjaman\Controllers\Peminjaman.php(44): helper([...])
+ 3 SYSTEMPATH\CodeIgniter.php(944): Peminjaman\Controllers\Peminjaman->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:48:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:48:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:48:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:48:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:49:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-20 14:49:00 --> [DEPRECATED] iconv(): Passing null to parameter #3 ($string) of type string is deprecated in APPPATH\Helpers\app_helper.php on line 131.
+ 1 APPPATH\Helpers\app_helper.php(131): iconv('utf-8', 'us-ascii//TRANSLIT', null)
+ 2 APPPATH\Modules\SubModule\Eksemplar\Views\update.php(33): unslugify(null)
+ 3 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Eksemplar\\Views\\update.php')
+ 4 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():237}()
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('Eksemplar\\Views\\update', [], true)
+ 6 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarFormController.php(282): view('Eksemplar\\Views\\update', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(974): Eksemplar\Controllers\EksemplarFormController->edit('13')
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarFormController))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:49:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:49:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:49:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:49:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-20 14:49:15 --> [DEPRECATED] Katalog\Controllers\KatalogFormController::edit(): Implicitly marking parameter $catalog_id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Katalog\Controllers\KatalogFormController.php on line 152.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Katalog\\Controllers\\KatalogFormController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Katalog\\Controllers\\KatalogFormController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Katalog\\Controllers\\KatalogFormController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Katalog\\Controllers\\KatalogFormController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('katalog/edit/20')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:49:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-20 14:49:19 --> [DEPRECATED] Katalog\Controllers\KatalogFormController::edit(): Implicitly marking parameter $catalog_id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Katalog\Controllers\KatalogFormController.php on line 152.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Katalog\\Controllers\\KatalogFormController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Katalog\\Controllers\\KatalogFormController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Katalog\\Controllers\\KatalogFormController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Katalog\\Controllers\\KatalogFormController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('katalog/edit/20')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:49:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:49:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-20 14:49:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-20 14:51:06 --> [DEPRECATED] Katalog\Controllers\KatalogFormController::edit(): Implicitly marking parameter $catalog_id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Katalog\Controllers\KatalogFormController.php on line 152.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Katalog\\Controllers\\KatalogFormController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Katalog\\Controllers\\KatalogFormController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Katalog\\Controllers\\KatalogFormController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Katalog\\Controllers\\KatalogFormController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('katalog/edit/20')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:51:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-20 14:51:26 --> [DEPRECATED] Katalog\Controllers\KatalogFormController::edit(): Implicitly marking parameter $catalog_id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Katalog\Controllers\KatalogFormController.php on line 152.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Katalog\\Controllers\\KatalogFormController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Katalog\\Controllers\\KatalogFormController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Katalog\\Controllers\\KatalogFormController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Katalog\\Controllers\\KatalogFormController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('katalog/edit/20')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-20 14:51:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

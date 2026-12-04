@@ -1,0 +1,272 @@
+/*
+ * Dashboard bergaya INA Digital (design.inadigital.go.id/pattern/dashboard):
+ * - Disusun berdasarkan prioritas: metrik utama di atas, data pendukung di bawah
+ * - Card Metrics: judul & subteks singkat, angka menonjol
+ * - Visual sederhana, mudah dibaca, hierarki konsisten
+ */
+.app-main__inner {
+    background: transparent;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Header halaman */
+.dash-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+}
+
+.dash-header h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    color: var(--ina-text, #1f2937);
+}
+
+.dash-subtitle {
+    margin: 6px 0 0;
+    font-size: 16px;
+    color: var(--ina-text-muted, #6b7280);
+}
+
+.dash-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+}
+
+.dash-actions small {
+    font-size: 13px;
+    color: var(--ina-text-muted, #6b7280);
+}
+
+/* Bagian */
+.dash-section {
+    margin-bottom: 32px;
+}
+
+.dash-section-title {
+    margin: 0 0 16px;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--ina-text, #1f2937);
+}
+
+.metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+/* Card Metrics */
+.metric-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    padding: 24px;
+    color: var(--ina-text, #1f2937);
+    text-decoration: none;
+    background: var(--ina-surface, #fff);
+    border: 1px solid var(--ina-border, #e5e7eb);
+    border-radius: var(--ina-radius, 12px);
+    box-shadow: var(--ina-shadow, 0 1px 3px rgba(16, 24, 40, .08));
+    transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+a.metric-card:hover {
+    color: var(--ina-text, #1f2937);
+    text-decoration: none;
+    border-color: #c7d4ea;
+    box-shadow: 0 4px 12px rgba(16, 24, 40, .08);
+}
+
+a.metric-card:focus-visible,
+.btn-send-api:focus-visible {
+    outline: 3px solid var(--ina-primary, #1d5fd1);
+    outline-offset: 3px;
+}
+
+.metric-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.metric-label {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ina-text-subtle, #374151);
+}
+
+.metric-value {
+    margin-top: 2px;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--ina-text, #1f2937);
+    font-variant-numeric: tabular-nums;
+}
+
+.metric-sub {
+    margin: 8px 0 0;
+    font-size: 14px;
+    color: var(--ina-text-muted, #6b7280);
+}
+
+.metric-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    font-size: 21px;
+    color: #fff;
+    border-radius: 8px;
+    background: var(--ina-primary, #1d5fd1);
+}
+
+.metric-icon.blue { background: var(--ina-primary, #1d5fd1); }
+.metric-icon.orange { background: var(--ina-warning, #e8700a); }
+.metric-icon.green { background: var(--ina-success, #1f7a36); }
+.metric-icon.teal { background: #0e7490; }
+.metric-icon.red { background: var(--ina-danger, #c62828); }
+.metric-icon.indigo { background: #3f3d9e; }
+
+/* Data pendukung: kartu lebih ringkas */
+.metric-card.compact {
+    padding: 20px 24px;
+}
+
+.metric-card.compact .metric-value {
+    font-size: 26px;
+}
+
+.metric-card.compact .metric-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+}
+
+/* Tooltip penjelasan tombol kirim laporan (muncul saat hover / fokus keyboard) */
+.dash-tooltip {
+    position: relative;
+    display: inline-flex;
+}
+
+.dash-tooltip-box {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    z-index: 50;
+    width: 300px;
+    padding: 10px 12px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #fff;
+    background: #1f2937;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(16, 24, 40, .18);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    transition: opacity .15s ease, transform .15s ease, visibility .15s;
+    pointer-events: none;
+}
+
+.dash-tooltip-box::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    right: 24px;
+    border: 6px solid transparent;
+    border-bottom-color: #1f2937;
+}
+
+.dash-tooltip:hover .dash-tooltip-box,
+.dash-tooltip:focus-within .dash-tooltip-box {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .dash-tooltip-box {
+        right: auto;
+        left: 0;
+        width: min(300px, calc(100vw - 32px));
+    }
+
+    .dash-tooltip-box::before {
+        right: auto;
+        left: 24px;
+    }
+}
+
+/* Tombol kirim laporan */
+.btn-send-api {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--ina-primary, #1d5fd1);
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color .15s ease;
+}
+
+.btn-send-api:hover {
+    background: var(--ina-primary-hover, #174ea9);
+}
+
+.btn-send-api:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .dash-header h1 {
+        font-size: 26px;
+    }
+
+    .dash-actions {
+        align-items: flex-start;
+    }
+
+    .metric-grid {
+        gap: 16px;
+    }
+
+    .metric-value {
+        font-size: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

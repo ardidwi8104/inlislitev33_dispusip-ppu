@@ -1,0 +1,359 @@
+ERROR - 2026-11-20 15:37:48 --> Unknown column 'cat.IsPopuler' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = :cat.IsOPAC:
+AND `cat`.`IsPopuler` = :cat.IsPopuler:
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', [...], false)
+ 5 APPPATH\Modules\Home\Controllers\Home.php(126): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Modules\Home\Controllers\Home.php(49): Home\Controllers\Home->getKoleksiUnggulanBooks()
+ 7 SYSTEMPATH\CodeIgniter.php(974): Home\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Home\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-11-20 15:38:14 --> Unknown column 'cat.IsPopuler' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`Subject`, `cat`.`CoverURL`
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`Subject`, `cat`.`CoverURL`
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`Subject`, `cat`.`CoverURL`
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`Subject`, `cat`.`CoverURL`
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = :cat.IsOPAC:
+AND `cat`.`IsPopuler` = :cat.IsPopuler:
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', [...], false)
+ 5 APPPATH\Modules\Opac\Controllers\Opac.php(236): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Modules\Opac\Controllers\Opac.php(196): Opac\Controllers\Opac->getCollectionTabBooks('featured', 8)
+ 7 APPPATH\Modules\Opac\Controllers\Opac.php(66): Opac\Controllers\Opac->getCollectionTabs()
+ 8 SYSTEMPATH\CodeIgniter.php(974): Opac\Controllers\Opac->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Opac\Controllers\Opac))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-11-20 15:38:20 --> Table 'inlislite_v33.profil_perpustakaan' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1', [], false)
+ 5 SYSTEMPATH\Model.php(297): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Modules\Profil\Models\ProfilModel.php(22): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Modules\Profil\Controllers\Profil.php(23): Profil\Models\ProfilModel->getProfil()
+ 9 SYSTEMPATH\CodeIgniter.php(974): Profil\Controllers\Profil->index()
+10 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Profil\Controllers\Profil))
+11 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-20 15:38:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'inlislite_v33.profil_perpustakaan' doesn't exist
+[Method: GET, Route: profil]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1', [], false)
+ 2 SYSTEMPATH\Model.php(297): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Modules\Profil\Models\ProfilModel.php(22): CodeIgniter\BaseModel->first()
+ 5 APPPATH\Modules\Profil\Controllers\Profil.php(23): Profil\Models\ProfilModel->getProfil()
+ 6 SYSTEMPATH\CodeIgniter.php(974): Profil\Controllers\Profil->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Profil\Controllers\Profil))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-20 15:38:20 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'inlislite_v33.profil_perpustakaan' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1', [], false)
+ 4 SYSTEMPATH\Model.php(297): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Modules\Profil\Models\ProfilModel.php(22): CodeIgniter\BaseModel->first()
+ 7 APPPATH\Modules\Profil\Controllers\Profil.php(23): Profil\Models\ProfilModel->getProfil()
+ 8 SYSTEMPATH\CodeIgniter.php(974): Profil\Controllers\Profil->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Profil\Controllers\Profil))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-11-20 15:38:20 --> [Caused by] mysqli_sql_exception: Table 'inlislite_v33.profil_perpustakaan' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `profil_perpustakaan`
+ LIMIT 1', [], false)
+ 5 SYSTEMPATH\Model.php(297): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Modules\Profil\Models\ProfilModel.php(22): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Modules\Profil\Controllers\Profil.php(23): Profil\Models\ProfilModel->getProfil()
+ 9 SYSTEMPATH\CodeIgniter.php(974): Profil\Controllers\Profil->index()
+10 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Profil\Controllers\Profil))
+11 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-11-20 15:38:24 --> Unknown column 'cat.IsPopuler' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`Subject`, `cat`.`CoverURL`
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`Subject`, `cat`.`CoverURL`
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`Subject`, `cat`.`CoverURL`
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`Subject`, `cat`.`CoverURL`
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = :cat.IsOPAC:
+AND `cat`.`IsPopuler` = :cat.IsPopuler:
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', [...], false)
+ 5 APPPATH\Modules\Opac\Controllers\Opac.php(236): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Modules\Opac\Controllers\Opac.php(196): Opac\Controllers\Opac->getCollectionTabBooks('featured', 8)
+ 7 APPPATH\Modules\Opac\Controllers\Opac.php(66): Opac\Controllers\Opac->getCollectionTabs()
+ 8 SYSTEMPATH\CodeIgniter.php(974): Opac\Controllers\Opac->index()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Opac\Controllers\Opac))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-11-20 15:38:34 --> Unknown column 'cat.IsPopuler' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = :cat.IsOPAC:
+AND `cat`.`IsPopuler` = :cat.IsPopuler:
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', [...], false)
+ 5 APPPATH\Modules\Home\Controllers\Home.php(126): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Modules\Home\Controllers\Home.php(49): Home\Controllers\Home->getKoleksiUnggulanBooks()
+ 7 SYSTEMPATH\CodeIgniter.php(974): Home\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Home\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-11-20 15:41:20 --> Unknown column 'cat.IsPopuler' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = :cat.IsOPAC:
+AND `cat`.`IsPopuler` = :cat.IsPopuler:
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', [...], false)
+ 5 APPPATH\Modules\Home\Controllers\Home.php(126): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Modules\Home\Controllers\Home.php(49): Home\Controllers\Home->getKoleksiUnggulanBooks()
+ 7 SYSTEMPATH\CodeIgniter.php(974): Home\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Home\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-11-20 15:42:16 --> Unknown column 'cat.IsPopuler' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = :cat.IsOPAC:
+AND `cat`.`IsPopuler` = :cat.IsPopuler:
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', [...], false)
+ 5 APPPATH\Modules\Home\Controllers\Home.php(126): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Modules\Home\Controllers\Home.php(49): Home\Controllers\Home->getKoleksiUnggulanBooks()
+ 7 SYSTEMPATH\CodeIgniter.php(974): Home\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Home\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-11-20 15:42:37 --> Unknown column 'cat.IsPopuler' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = :cat.IsOPAC:
+AND `cat`.`IsPopuler` = :cat.IsPopuler:
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', [...], false)
+ 5 APPPATH\Modules\Home\Controllers\Home.php(126): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Modules\Home\Controllers\Home.php(49): Home\Controllers\Home->getKoleksiUnggulanBooks()
+ 7 SYSTEMPATH\CodeIgniter.php(974): Home\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Home\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-11-20 15:43:14 --> Unknown column 'cat.IsPopuler' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = 1
+AND `cat`.`IsPopuler` = 1
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT `cat`.`ID`, `cat`.`Title`, `cat`.`Author`, `cat`.`Publisher`, `cat`.`PublishYear`, `cat`.`CoverURL`, (SELECT COUNT(*) FROM collections c2 WHERE c2.Catalog_id = cat.ID) AS TotalItem, (SELECT COUNT(*) FROM collections c3 WHERE c3.Catalog_id = cat.ID AND c3.Status_id = 1) AS TersediaItem, (SELECT COUNT(*) FROM collectionloanitems cli JOIN collections col ON col.ID = cli.Collection_id WHERE col.Catalog_id = cat.ID) AS LoanCount
+FROM `catalogs` `cat`
+WHERE `cat`.`IsOPAC` = :cat.IsOPAC:
+AND `cat`.`IsPopuler` = :cat.IsPopuler:
+ORDER BY `cat`.`ID` DESC
+ LIMIT 8', [...], false)
+ 5 APPPATH\Modules\Home\Controllers\Home.php(126): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Modules\Home\Controllers\Home.php(49): Home\Controllers\Home->getKoleksiUnggulanBooks()
+ 7 SYSTEMPATH\CodeIgniter.php(974): Home\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(Home\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

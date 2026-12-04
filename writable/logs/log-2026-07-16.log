@@ -1,0 +1,35 @@
+CRITICAL - 2026-07-16 08:57:10 --> Error: Class "PhpOffice\PhpWord\PhpWord" not found
+[Method: POST, Route: eksemplar/print_label]
+in APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php on line 148.
+ 1 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(140): Eksemplar\Controllers\EksemplarLabelController->_generateWordDoc([...])
+ 2 SYSTEMPATH\CodeIgniter.php(951): Eksemplar\Controllers\EksemplarLabelController->print_label()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-16 08:57:44 --> Error: Class "PhpOffice\PhpWord\PhpWord" not found
+[Method: POST, Route: eksemplar/print_label]
+in APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php on line 148.
+ 1 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(140): Eksemplar\Controllers\EksemplarLabelController->_generateWordDoc([...])
+ 2 SYSTEMPATH\CodeIgniter.php(951): Eksemplar\Controllers\EksemplarLabelController->print_label()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-16 08:58:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-16 08:58:11 --> Error: Class "PhpOffice\PhpWord\PhpWord" not found
+[Method: POST, Route: eksemplar/print_label]
+in APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php on line 148.
+ 1 APPPATH\Modules\SubModule\Eksemplar\Controllers\EksemplarLabelController.php(140): Eksemplar\Controllers\EksemplarLabelController->_generateWordDoc([...])
+ 2 SYSTEMPATH\CodeIgniter.php(951): Eksemplar\Controllers\EksemplarLabelController->print_label()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Eksemplar\Controllers\EksemplarLabelController))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-16 09:05:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 09:06:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 09:06:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 09:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

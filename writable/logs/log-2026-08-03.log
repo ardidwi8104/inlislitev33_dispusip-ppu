@@ -1,0 +1,63 @@
+DEBUG - 2026-08-03 11:42:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-03 11:42:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-03 11:42:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-03 11:42:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-03 11:42:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-03 11:42:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-08-03 11:42:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-08-03 11:42:55 --> [DEPRECATED] Katalog\Controllers\KatalogFormController::edit(): Implicitly marking parameter $catalog_id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Katalog\Controllers\KatalogFormController.php on line 152.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Katalog\\Controllers\\KatalogFormController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Katalog\\Controllers\\KatalogFormController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Katalog\\Controllers\\KatalogFormController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Katalog\\Controllers\\KatalogFormController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('katalog/edit/20')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-03 11:42:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-08-03 11:42:58 --> [DEPRECATED] Katalog\Controllers\KatalogFormController::edit(): Implicitly marking parameter $catalog_id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Katalog\Controllers\KatalogFormController.php on line 152.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Katalog\\Controllers\\KatalogFormController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Katalog\\Controllers\\KatalogFormController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Katalog\\Controllers\\KatalogFormController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Katalog\\Controllers\\KatalogFormController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('katalog/edit/20')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-03 11:42:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-08-03 11:43:33 --> [DEPRECATED] Katalog\Controllers\KatalogFormController::edit(): Implicitly marking parameter $catalog_id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Katalog\Controllers\KatalogFormController.php on line 152.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Katalog\\Controllers\\KatalogFormController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Katalog\\Controllers\\KatalogFormController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Katalog\\Controllers\\KatalogFormController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Katalog\\Controllers\\KatalogFormController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('katalog/edit/20')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-03 11:43:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-08-03 11:46:10 --> [DEPRECATED] Katalog\Controllers\KatalogFormController::edit(): Implicitly marking parameter $catalog_id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Katalog\Controllers\KatalogFormController.php on line 152.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Katalog\\Controllers\\KatalogFormController.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Katalog\\Controllers\\KatalogFormController')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Katalog\\Controllers\\KatalogFormController')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\Katalog\\Controllers\\KatalogFormController')
+ 6 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('katalog/edit/20')
+ 8 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-08-03 11:46:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

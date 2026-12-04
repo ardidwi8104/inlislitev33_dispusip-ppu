@@ -1,0 +1,74 @@
+DEBUG - 2026-05-18 23:09:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:09:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:10:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:10:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:10:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:11:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-18 23:11:18 --> daftarkanInlisLite HTTP 404: <!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+DEBUG - 2026-05-18 23:12:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-18 23:12:26 --> daftarkanInlisLite HTTP 500: {"error":"Database error: 1366 (HY000): Incorrect integer value: 'null' for column 'prov_id' at row 1"}
+
+DEBUG - 2026-05-18 23:14:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:14:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:22:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-18 23:22:38 --> daftarkanInlisLite cURL Error [28]: Connection timed out after 10009 milliseconds
+DEBUG - 2026-05-18 23:23:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:26:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:33:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:34:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-18 23:34:10 --> daftarkanInlisLite cURL Error [28]: Connection timed out after 10002 milliseconds
+DEBUG - 2026-05-18 23:34:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-18 23:34:28 --> daftarkanInlisLite HTTP 500: {"error":"Database error: 1264 (22003): Out of range value for column 'kelurahan_id' at row 1"}
+
+DEBUG - 2026-05-18 23:41:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:42:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:47:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-18 23:48:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-18 23:48:12 --> daftarkanInlisLite HTTP 500: {"error":"Database error: 1264 (22003): Out of range value for column 'kelurahan_id' at row 1"}
+
+DEBUG - 2026-05-18 23:50:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-05-18 23:52:48 --> [DEPRECATED] Anggota\Controllers\Anggota::edit(): Implicitly marking parameter $ID as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Keanggotaan\Anggota\Controllers\Anggota.php on line 470.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Keanggotaan\\Anggota\\Controllers\\Anggota.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Anggota\\Controllers\\Anggota')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Anggota\\Controllers\\Anggota')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Anggota\\Controllers\\Anggota')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('anggota/create')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-05-18 23:52:48 --> [DEPRECATED] Anggota\Controllers\Anggota::detail(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Keanggotaan\Anggota\Controllers\Anggota.php on line 841.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Keanggotaan\\Anggota\\Controllers\\Anggota.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Anggota\\Controllers\\Anggota')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Anggota\\Controllers\\Anggota')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Anggota\\Controllers\\Anggota')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('anggota/create')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-05-18 23:52:48 --> [DEPRECATED] Anggota\Controllers\Anggota::bebaspustaka(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Keanggotaan\Anggota\Controllers\Anggota.php on line 1389.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Keanggotaan\\Anggota\\Controllers\\Anggota.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Anggota\\Controllers\\Anggota')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Anggota\\Controllers\\Anggota')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Anggota\\Controllers\\Anggota')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('anggota/create')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-18 23:52:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

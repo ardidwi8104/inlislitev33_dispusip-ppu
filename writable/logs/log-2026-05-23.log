@@ -1,0 +1,457 @@
+WARNING - 2026-05-23 00:12:49 --> [DEPRECATED] Tag\Controllers\Tag::edit(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php on line 134.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Administrasi\\PengaturanKatalog\\Tag\\Controllers\\Tag.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Tag\\Controllers\\Tag')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Tag\\Controllers\\Tag')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Tag\\Controllers\\Tag')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('master-tag')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-23 00:12:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-23 00:12:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-05-23 00:13:15 --> [DEPRECATED] Tag\Controllers\Tag::edit(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php on line 134.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Administrasi\\PengaturanKatalog\\Tag\\Controllers\\Tag.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Tag\\Controllers\\Tag')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Tag\\Controllers\\Tag')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Tag\\Controllers\\Tag')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('master-tag/create')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-23 00:13:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-05-23 00:13:29 --> [DEPRECATED] Tag\Controllers\Tag::edit(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php on line 134.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Administrasi\\PengaturanKatalog\\Tag\\Controllers\\Tag.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Tag\\Controllers\\Tag')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Tag\\Controllers\\Tag')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Tag\\Controllers\\Tag')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('master-tag')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-23 00:13:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-23 00:13:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-23 00:13:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-23 00:13:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-05-23 00:13:59 --> [DEPRECATED] Tag\Controllers\Tag::edit(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php on line 134.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Administrasi\\PengaturanKatalog\\Tag\\Controllers\\Tag.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Tag\\Controllers\\Tag')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Tag\\Controllers\\Tag')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Tag\\Controllers\\Tag')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('master-tag/edit/36')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-23 00:13:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-23 00:13:59 --> Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=36', 'data')
+ 8 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(36)
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:13:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ID' in 'field list'
+[Method: GET, Route: master-tag/edit/36]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36', [], false)
+ 2 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=36', 'data')
+ 5 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(36)
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:13:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36', [], false)
+ 4 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=36', 'data')
+ 7 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(36)
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:13:59 --> [Caused by] mysqli_sql_exception: Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 36', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=36', 'data')
+ 8 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(36)
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-05-23 00:14:02 --> [DEPRECATED] Tag\Controllers\Tag::edit(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php on line 134.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Administrasi\\PengaturanKatalog\\Tag\\Controllers\\Tag.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Tag\\Controllers\\Tag')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Tag\\Controllers\\Tag')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Tag\\Controllers\\Tag')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('master-tag')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-23 00:14:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-23 00:14:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-05-23 00:14:41 --> [DEPRECATED] Tag\Controllers\Tag::edit(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php on line 134.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Administrasi\\PengaturanKatalog\\Tag\\Controllers\\Tag.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Tag\\Controllers\\Tag')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Tag\\Controllers\\Tag')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Tag\\Controllers\\Tag')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('master-tag/edit/31')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-23 00:14:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-23 00:14:41 --> Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 8 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:14:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ID' in 'field list'
+[Method: GET, Route: master-tag/edit/31]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 2 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 5 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:14:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 4 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 7 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:14:41 --> [Caused by] mysqli_sql_exception: Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 8 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-05-23 00:21:41 --> [DEPRECATED] Tag\Controllers\Tag::edit(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php on line 134.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Administrasi\\PengaturanKatalog\\Tag\\Controllers\\Tag.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Tag\\Controllers\\Tag')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Tag\\Controllers\\Tag')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Tag\\Controllers\\Tag')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('master-tag/edit/31')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-23 00:21:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-23 00:21:42 --> Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 8 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:21:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ID' in 'field list'
+[Method: GET, Route: master-tag/edit/31]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 2 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 5 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:21:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 4 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 7 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:21:42 --> [Caused by] mysqli_sql_exception: Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 8 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-05-23 00:22:20 --> [DEPRECATED] Tag\Controllers\Tag::edit(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php on line 134.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Administrasi\\PengaturanKatalog\\Tag\\Controllers\\Tag.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Tag\\Controllers\\Tag')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Tag\\Controllers\\Tag')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Tag\\Controllers\\Tag')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('master-tag/edit/31')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-23 00:22:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-05-23 00:22:20 --> Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 8 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:22:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ID' in 'field list'
+[Method: GET, Route: master-tag/edit/31]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 2 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 5 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:22:20 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 4 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 7 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-23 00:22:20 --> [Caused by] mysqli_sql_exception: Unknown column 'ID' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT `ID`, `Field_id`, `Code`, `Name`
+FROM `fieldindicator1s`
+WHERE `Field_id` = 31', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Common.php(442): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php(287): get_table('fieldindicator1s', 'ID, Field_id, Code, Name', 'Field_id=31', 'data')
+ 8 SYSTEMPATH\CodeIgniter.php(951): Tag\Controllers\Tag->edit(31)
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(Tag\Controllers\Tag))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-05-23 00:33:51 --> [DEPRECATED] Tag\Controllers\Tag::edit(): Implicitly marking parameter $id as nullable is deprecated, the explicit nullable type must be used instead in APPPATH\Modules\SubModule\Administrasi\PengaturanKatalog\Tag\Controllers\Tag.php on line 134.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\laragon\\www\\inlislitev33\\vendor\\codeigniter4\\framework\\system\\Debug\\Exceptions.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\inlislitev33\\app\\Modules\\SubModule\\Administrasi\\PengaturanKatalog\\Tag\\Controllers\\Tag.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('Tag\\Controllers\\Tag')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('Tag\\Controllers\\Tag')
+ 5 SYSTEMPATH\Router\Router.php(792): class_exists('\\Tag\\Controllers\\Tag')
+ 6 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('master-tag/edit/31')
+ 8 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-05-23 00:33:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-23 08:22:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-05-23 08:22:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
